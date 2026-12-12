@@ -12,6 +12,20 @@
 | 4 | 모델링 | 파생변수 검증, 로지스틱 회귀·랜덤포레스트·XGBoost 학습, 중첩 교차검증 및 튜닝 | [검증 성능](results/reference/tuning_nested_oof.csv) |
 | 5 | 평가 | 튜닝 전후 성능 비교, 최종 모델 선정, 정원별·고객군별 재현율 확인 | [테스트 성능](results/reference/tuning_test_final.csv) · [고객군별 평가](results/reference/segments.csv) |
 
+## EDA 수행 내역
+
+팀 전처리 및 EDA 자료 15~51쪽 기준으로 코드 재구성. [상세 결과표 41개](results/eda) 및 [주요 수치 대조 결과](results/eda/eda_verification.csv) 저장.
+
+| 자료 위치 | 수행 항목 | 결과 예시 |
+|---|---|---|
+| 15~20쪽 | 전체·이탈 고객 구성비, 가입 기간 3구간 및 9구간, 계약별 Wilson 신뢰구간 산출 | [가입 기간 9구간](results/eda/eda_duration_nine.csv) |
+| 21~28쪽 | 요금 사분위, 인터넷·결제·청구 교차분석, 상품 구성 표준화 | [월 요금 차이](results/eda/eda_fee_standardized.csv) |
+| 29~37쪽 | 부가서비스 6종 및 회선별 비교, 계약과 가입 기간 표준화 전후 이탈률 검증 | [서비스별 격차](results/eda/eda_service_adjusted.csv) |
+| 38~42쪽 | 성별·고령·가구 특성 비교, 도시 및 우편번호별 표본 수 확인 | [지역별 집계](results/eda/eda_geography.csv) |
+| 43~44쪽 | 기존 점수·CLTV 사분위 및 계약별 이탈 사유 20종 집계 | [이탈 사유](results/eda/eda_reasons.csv) |
+| 45~48쪽 | 주가설 2건 및 추가 변수 17개 검정, Holm 보정 | [검정 결과](results/exploratory_tests.csv) |
+| 49~51쪽 | 조건별 이탈자 포착률 및 평가 기준 확인 | [조건별 집계](results/rule_funnel.csv) |
+
 ## 실행 조건 및 검증 내역
 
 - 제한된 표본 활용을 위해 테스트 고객 1,409명을 분리한 뒤 학습 고객 5,634명에 층화 5겹 교차검증 적용

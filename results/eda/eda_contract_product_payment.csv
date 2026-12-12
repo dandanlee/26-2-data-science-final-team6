@@ -1,0 +1,37 @@
+﻿Contract,Internet Service,Payment Method,size,sum,mean
+Month-to-month,DSL,Bank transfer (automatic),197,39,0.19796954314720813
+Month-to-month,DSL,Credit card (automatic),185,50,0.2702702702702703
+Month-to-month,DSL,Electronic check,474,192,0.4050632911392405
+Month-to-month,DSL,Mailed check,367,113,0.3079019073569482
+Month-to-month,Fiber optic,Bank transfer (automatic),327,149,0.45565749235474007
+Month-to-month,Fiber optic,Credit card (automatic),293,122,0.41638225255972694
+Month-to-month,Fiber optic,Electronic check,1307,789,0.603672532517215
+Month-to-month,Fiber optic,Mailed check,201,102,0.5074626865671642
+Month-to-month,No,Bank transfer (automatic),65,13,0.2
+Month-to-month,No,Credit card (automatic),65,6,0.09230769230769231
+Month-to-month,No,Electronic check,69,13,0.18840579710144928
+Month-to-month,No,Mailed check,325,67,0.20615384615384616
+One year,DSL,Bank transfer (automatic),145,11,0.07586206896551724
+One year,DSL,Credit card (automatic),172,17,0.09883720930232558
+One year,DSL,Electronic check,116,11,0.09482758620689655
+One year,DSL,Mailed check,137,14,0.10218978102189781
+One year,Fiber optic,Bank transfer (automatic),157,23,0.1464968152866242
+One year,Fiber optic,Credit card (automatic),150,23,0.15333333333333332
+One year,Fiber optic,Electronic check,196,51,0.2602040816326531
+One year,Fiber optic,Mailed check,36,7,0.19444444444444445
+One year,No,Bank transfer (automatic),89,4,0.0449438202247191
+One year,No,Credit card (automatic),76,1,0.013157894736842105
+One year,No,Electronic check,35,2,0.05714285714285714
+One year,No,Mailed check,164,2,0.012195121951219513
+Two year,DSL,Bank transfer (automatic),224,3,0.013392857142857142
+Two year,DSL,Credit card (automatic),237,5,0.02109704641350211
+Two year,DSL,Electronic check,58,4,0.06896551724137931
+Two year,DSL,Mailed check,109,0,0.0
+Two year,Fiber optic,Bank transfer (automatic),162,15,0.09259259259259259
+Two year,Fiber optic,Credit card (automatic),154,6,0.03896103896103896
+Two year,Fiber optic,Electronic check,92,9,0.09782608695652174
+Two year,Fiber optic,Mailed check,21,1,0.047619047619047616
+Two year,No,Bank transfer (automatic),178,1,0.0056179775280898875
+Two year,No,Credit card (automatic),190,2,0.010526315789473684
+Two year,No,Electronic check,18,0,0.0
+Two year,No,Mailed check,252,2,0.007936507936507936
