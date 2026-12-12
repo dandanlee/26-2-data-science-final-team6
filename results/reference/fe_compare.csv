@@ -1,0 +1,5 @@
+model,features,PR-AUC,ROC-AUC,Recall@20%,Lift@20%
+Logistic(L2),base,0.6769,0.8581,0.5204,2.602
+Logistic(L2),extended,0.6841,0.8602,0.5251,2.6254
+RandomForest,base,0.6664,0.8578,0.5184,2.592
+RandomForest,extended,0.6672,0.8568,0.5144,2.5719

@@ -1,0 +1,5 @@
+features,model,ΔPR-AUC,CI_low,CI_high,Δ재현율@20%(%p),채택(CI하한>0 & ≥3%p)
+base,RandomForest,-0.0101,-0.0218,0.0018,-0.4013,False
+base,XGBoost,0.0101,-0.0017,0.0208,0.0669,False
+extended,RandomForest,-0.0166,-0.0272,-0.0061,-1.1371,False
+extended,XGBoost,-0.003,-0.0125,0.0063,-0.9365,False

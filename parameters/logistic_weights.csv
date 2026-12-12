@@ -1,0 +1,44 @@
+﻿column,coef
+num__Tenure Months,-0.770914311872217
+num__Monthly Charges,0.2200895362846311
+cat__Senior Citizen_No,-0.03476734613590975
+cat__Senior Citizen_Yes,0.035102250323707215
+cat__Partner_No,-0.09020438258787553
+cat__Partner_Yes,0.0905392867756743
+cat__Dependents_No,0.6455709702063359
+cat__Dependents_Yes,-0.6452360660185342
+cat__Phone Service_No,0.10380900073722962
+cat__Phone Service_Yes,-0.10347409654943066
+cat__Multiple Lines_No,-0.18461152114352386
+cat__Multiple Lines_No phone service,0.10380900073722962
+cat__Multiple Lines_Yes,0.08113742459409339
+cat__Internet Service_DSL,-0.2705717590975659
+cat__Internet Service_Fiber optic,0.3328658966273248
+cat__Internet Service_No,-0.06195923334195884
+cat__Online Security_No,0.23773271265730422
+cat__Online Security_No internet service,-0.06195923334195884
+cat__Online Security_Yes,-0.17543857512754743
+cat__Online Backup_No,0.11349062537317722
+cat__Online Backup_No internet service,-0.06195923334195884
+cat__Online Backup_Yes,-0.05119648784342084
+cat__Device Protection_No,0.06896334901485657
+cat__Device Protection_No internet service,-0.06195923334195884
+cat__Device Protection_Yes,-0.00666921148509956
+cat__Tech Support_No,0.22270791361339526
+cat__Tech Support_No internet service,-0.06195923334195884
+cat__Tech Support_Yes,-0.16041377608363808
+cat__Streaming TV_No,-0.06153371154697519
+cat__Streaming TV_No internet service,-0.06195923334195884
+cat__Streaming TV_Yes,0.12382784907673254
+cat__Streaming Movies_No,-0.052196675479235025
+cat__Streaming Movies_No internet service,-0.06195923334195884
+cat__Streaming Movies_Yes,0.11449081300899137
+cat__Contract_Month-to-month,0.5559228276534375
+cat__Contract_One year,-0.1208003751725601
+cat__Contract_Two year,-0.43478754829307503
+cat__Paperless Billing_No,-0.17097924844625578
+cat__Paperless Billing_Yes,0.17131415263405492
+cat__Payment Method_Bank transfer (automatic),-0.10648793013787265
+cat__Payment Method_Credit card (automatic),-0.1417837847137831
+cat__Payment Method_Electronic check,0.26482173518226787
+cat__Payment Method_Mailed check,-0.016215116142812645

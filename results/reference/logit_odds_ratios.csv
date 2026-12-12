@@ -1,0 +1,21 @@
+,OR,CI_low,CI_high,p,유의(CI가 1 제외)
+Senior Citizen,1.019,0.846,1.227,0.844,False
+Partner,1.341,1.135,1.584,0.001,True
+Dependents,0.192,0.147,0.25,0.0,True
+Phone Service,0.613,0.461,0.815,0.001,True
+Paperless Billing,1.427,1.208,1.685,0.0,True
+Online Security,0.69,0.571,0.834,0.0,True
+Online Backup,0.898,0.757,1.065,0.217,False
+Device Protection,0.981,0.823,1.171,0.835,False
+Tech Support,0.714,0.589,0.865,0.001,True
+Streaming TV,1.34,1.12,1.603,0.001,True
+Streaming Movies,1.306,1.092,1.563,0.003,True
+Multiple Lines,1.411,1.181,1.685,0.0,True
+Internet: Fiber optic,2.376,1.933,2.92,0.0,True
+Internet: No,0.465,0.341,0.634,0.0,True
+Contract: One year,0.475,0.374,0.603,0.0,True
+Contract: Two year,0.265,0.18,0.389,0.0,True
+Pay: Credit card (automatic),0.956,0.74,1.235,0.73,False
+Pay: Electronic check,1.456,1.177,1.802,0.001,True
+Pay: Mailed check,1.114,0.862,1.439,0.408,False
+Tenure (1SD),0.437,0.384,0.498,0.0,True

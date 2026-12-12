@@ -1,0 +1,13 @@
+antecedents,consequents,support,confidence,lift
+"Device Protection, Online Security",Tech Support,0.101,0.648,2.214
+"DSL, Tech Support",Online Security,0.104,0.619,2.149
+"DSL, Online Security",Tech Support,0.104,0.618,2.11
+"Streaming Movies, Tech Support",Device Protection,0.127,0.717,2.072
+"Device Protection, Streaming TV",Streaming Movies,0.183,0.81,2.072
+"Streaming TV, Tech Support",Device Protection,0.124,0.704,2.035
+"Device Protection, Streaming Movies",Streaming TV,0.183,0.79,2.028
+"Device Protection, Tech Support",Online Security,0.101,0.579,2.008
+"Streaming TV, Tech Support",Streaming Movies,0.137,0.78,1.995
+"Online Security, Streaming Movies",Device Protection,0.107,0.687,1.988
+"Streaming Movies, Tech Support",Streaming TV,0.137,0.772,1.984
+"Streaming Movies, 다회선",Streaming TV,0.174,0.763,1.958

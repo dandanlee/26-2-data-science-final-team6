@@ -1,0 +1,4 @@
+model,튜닝 ΔPR-AUC,CI_low,CI_high,CI 하한>0
+Logistic,0.0002,-0.0011,0.0014,False
+RF,-0.0096,-0.021,0.0013,False
+XGB,-0.0301,-0.0409,-0.018,False
